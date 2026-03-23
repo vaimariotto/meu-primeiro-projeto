@@ -1,0 +1,42 @@
+.settings-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+}
+
+.settings-item + .settings-item {
+  border-top: 1px solid var(--gray-100);
+}
+
+.settings-icon {
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.settings-info {
+  flex: 1;
+}
+
+.settings-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.settings-value {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-top: 1px;
+}
+
+.logout-btn {
+  margin-top: 24px;
+  color: #dc2626;
+  border-color: #fecaca;
+}
+
+.logout-btn:hover {
+  background: #fef2f2;
+}

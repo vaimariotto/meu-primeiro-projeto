@@ -1,0 +1,110 @@
+.numeric-tracker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: var(--radius-md);
+  background: var(--gray-50);
+}
+
+.numeric-progress-ring {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
+
+.progress-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.progress-ring-fill {
+  transition: stroke-dashoffset 0.4s ease;
+}
+
+.progress-icon {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.125rem;
+}
+
+.numeric-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.numeric-name {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.numeric-value {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.numeric-value:hover {
+  color: var(--primary-600);
+}
+
+.numeric-edit {
+  margin-top: 2px;
+}
+
+.numeric-input {
+  width: 60px;
+  padding: 2px 6px;
+  border: 1.5px solid var(--primary-400);
+  border-radius: var(--radius-sm);
+  font-size: 0.8125rem;
+  font-family: inherit;
+  outline: none;
+  color: var(--text-primary);
+}
+
+.numeric-controls {
+  display: flex;
+  gap: 4px;
+}
+
+.numeric-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border);
+  background: var(--bg);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+  font-family: inherit;
+  padding: 0;
+}
+
+.numeric-btn:hover {
+  border-color: var(--primary-300);
+  color: var(--primary-600);
+}
+
+.numeric-btn--add {
+  background: var(--primary-50);
+  border-color: var(--primary-200);
+  color: var(--primary-600);
+}
+
+.numeric-btn--add:hover {
+  background: var(--primary-100);
+}

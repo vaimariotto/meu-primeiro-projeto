@@ -1,0 +1,9 @@
+.numeric-trackers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.add-tracker-btn {
+  margin-top: 16px;
+}

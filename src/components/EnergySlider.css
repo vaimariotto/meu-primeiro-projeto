@@ -1,0 +1,39 @@
+.energy-slider {
+  padding: 4px 0;
+}
+
+.energy-dots {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.energy-dot {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid var(--gray-300);
+  background: var(--bg);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.energy-dot:hover {
+  border-color: var(--primary-400);
+  background: var(--primary-50);
+}
+
+.energy-dot--filled {
+  border-color: var(--primary-500);
+  background: var(--gradient-primary);
+  box-shadow: 0 2px 8px rgba(139, 92, 246, 0.3);
+}
+
+.energy-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}

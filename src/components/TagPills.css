@@ -1,0 +1,37 @@
+.tag-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 14px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--border);
+  background: var(--bg);
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tag-pill:hover {
+  border-color: var(--primary-300);
+  background: var(--primary-50);
+}
+
+.tag-pill--active {
+  border-color: var(--primary-400);
+  background: var(--primary-100);
+  color: var(--primary-700);
+}
+
+.tag-emoji {
+  font-size: 0.875rem;
+}
